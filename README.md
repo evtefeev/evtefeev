@@ -1,16 +1,115 @@
-## Hi there 👋
+# Hi, I'm Nikita 👋
 
-<!--
-**evtefeev/evtefeev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Python Developer | Automation Engineer | AI Enthusiast
 
-Here are some ideas to get you started:
+I build scalable backend systems, automation tools, parsers, and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* ⚡ Python, FastAPI, Flask, Docker
+* ☁️ AWS / GCP / Linux
+* 📊 Data Engineering & High-Load Systems
+* 🤖 Automation, Web Scraping, AI
+* 🧠 TensorFlow / PyTorch / Computer Vision
+
+---
+
+# 🚀 Tech Stack
+
+## Backend
+
+* Python
+* FastAPI
+* Flask
+* REST API
+* AsyncIO
+
+## Databases
+
+* PostgreSQL
+* SQLite
+* Redis
+* ClickHouse
+* BigQuery
+
+## DevOps & Cloud
+
+* Docker
+* Linux
+* Git
+* AWS
+* GCP
+
+## Data & AI
+
+* TensorFlow
+* PyTorch
+* Pandas
+* NumPy
+* OpenCV
+
+---
+
+# 📌 Featured Projects
+
+## High-Load Data Collection Service
+
+Distributed system for collecting and processing data from open sources with scalable architecture.
+
+### Stack
+
+Python • FastAPI • Redis • Docker • PostgreSQL • MongoDB
+
+---
+
+## AI & Computer Vision Experiments
+
+Projects related to neural networks, speech processing, and 3D computer vision.
+
+### Stack
+
+PyTorch • TensorFlow • OpenCV
+
+---
+
+## Web Automation Toolkit
+
+Automation scripts for scraping, browser automation, CAPTCHA handling, and async task execution.
+
+### Stack
+
+Python • aiohttp • BeautifulSoup • Playwright
+
+---
+
+# 📈 GitHub Stats
+
+```md
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=evtefeev&show_icons=true)
+```
+
+```md
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=evtefeev&layout=compact)
+```
+
+---
+
+# 🌍 Connect With Me
+
+* Portfolio: [https://evtefeev.site](https://evtefeev.site)
+* Email: [nikita.evtefeev@gmail.com](mailto:nikita.evtefeev@gmail.com)
+* Telegram: @evtefeev
+
+---
+
+# 🧠 Interests
+
+* High-load systems
+* AI & Machine Learning
+* Data Engineering
+* Automation
+* Distributed systems
+* Trading systems
+* Computer Vision
+
+---
+
+> "Build systems that scale, automate, and solve real problems."
